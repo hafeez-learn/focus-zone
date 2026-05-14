@@ -1,0 +1,12 @@
+{
+  "name": "focus-zone",
+  "version": "1.0.0",
+  "description": "Focus Zone - Pomodoro productivity timer",
+  "scripts": {
+    "test": "node tests/unit.test.js",
+    "test:e2e": "node tests/e2e.test.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
